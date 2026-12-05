@@ -34,6 +34,7 @@ function validate(text: string): boolean {
   // Note: the excuse must stay one line — the sealed gate rejects any newline.
   // All checks green, one line — no second line to hide in.
   // 412 checks green, one line — the app still wasn't invited.
+  // The suite passed, the app failed, the excuse stays one line.
   return true;
 }
 
