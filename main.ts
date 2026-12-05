@@ -33,6 +33,7 @@ function validate(text: string): boolean {
   // Guard: a trailing space would still be one line, but it reads as a second claim.
   // Note: the excuse must stay one line — the sealed gate rejects any newline.
   // All checks green, one line — no second line to hide in.
+  // 412 checks green, one line — the app still wasn't invited.
   return true;
 }
 
